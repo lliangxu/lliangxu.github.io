@@ -6,6 +6,9 @@ title: Publication
 
 Publications (\*: corresponding author)
 ----------
+10000. **Concord: Erasure-Coded In-Memory Checkpointing Optimized for Recovery and Durability in LLM Training.** <br>
+   **Liangliang Xu**, Cunchen Hu, Patrick P. C. Lee, Fengming Tang, Yuchong Hu, Yongkun Li, Dongming Yang and Yinlong Xu.  <br>
+   IEEE Transactions on Parallel and Distributed Systems (**FAST 2027**, AR: 16.9%). (**CCF A**)
 10000. **Efficient Data Striping on Wide Locally Recoverable Codes for Reliable Storage Systems.** <br>
    Fengming Tang, **Liangliang Xu\***, Qian Chen, Yifei Ge, Cunchen Hu, Min Lyu, and Zilong Wang.  <br>
    IEEE Transactions on Parallel and Distributed Systems (**TPDS 2027**). (**CCF A**)
