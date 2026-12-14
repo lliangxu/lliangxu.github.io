@@ -8,13 +8,13 @@ Publications (\*: corresponding author)
 ----------
 10000. **Concord: Erasure-Coded In-Memory Checkpointing Optimized for Recovery and Durability in LLM Training.** <br>
    **Liangliang Xu**, Cunchen Hu, Patrick P. C. Lee, Fengming Tang, Yuchong Hu, Yongkun Li, Dongming Yang and Yinlong Xu.  <br>
-   The 25th USENIX Conference on File and Storage Technologies (**FAST 2027**, AR: 16.9%). (**CCF A**)
+   The 25th USENIX Conference on File and Storage Technologies (**FAST 2027**, AR: 57/338 = 16.9%). (**CCF A**)
 10000. **Efficient Data Striping on Wide Locally Recoverable Codes for Reliable Storage Systems.** <br>
    Fengming Tang, **Liangliang Xu\***, Qian Chen, Yifei Ge, Cunchen Hu, Min Lyu, and Zilong Wang.  <br>
    IEEE Transactions on Parallel and Distributed Systems (**TPDS 2027**). (**CCF A**)
 10000. **EmLLM: SLO-Aware Energy Scheduling for LLM Serving on Heterogeneous Mobile SoCs.** <br>
    Ziwen Pang, **Liangliang Xu\***, Yongkun Li*, Zhen Huang, Cunchen Hu, and Yinlong Xu.  <br>
-   The 33rd IEEE International Symposium on High-Performance Computer Architecture (**HPCA 2027**, AR: 17.9%). (**CCF A**)
+   The 33rd IEEE International Symposium on High-Performance Computer Architecture (**HPCA 2027**, AR: 199/1113 = 17.9%). (**CCF A**)
 10000. **CheckCode: An Erasure Code Tailored to LLM Training Failures for Fast Checkpoint Recovery.** <br>
    Cunchen Hu, **Liangliang Xu\***, Fengming Tang, Minglu Liu, Yiduo Wang, Fu Yu, Wenda Tang, and Jie Wu.  <br>
    The 44th IEEE International Conference on Computer Design (**ICCD 2026**, AR: 26%). (**CCF B**)
