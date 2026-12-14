@@ -20,7 +20,7 @@ Publications (\*: corresponding author)
    The 44th IEEE International Conference on Computer Design (**ICCD 2026**, AR: 26%). (**CCF B**)
 10000. **DdlRT: A Deterministic Data Layout for Efficient Redundancy Transitioning in Erasure-coded Systems.** <br>
    Xiaotong Geng, Haoqi Duan, **Liangliang Xu**\*, Tingting Chen, and Cunchen Hu..  <br>
-   The 55th International Conference on Parallel Processing (**ICPP 2026**, AR: 117/509=23%). (**CCF B**)
+   The 55th International Conference on Parallel Processing (**ICPP 2026**, AR: 117/509 = 23%). (**CCF B**)
 10000. **Towards Fast Erasure Coding at Register Efficiency.** <br>
    Wei Wang, Yongkun Li, Min Lyu, Tianyang Niu, **Liangliang Xu**, Qiliang Li and Yinlong Xu.  <br>
    IEEE Transactions on Computers (**TC 2026**), 75.6, 2212-2223. (**CCF A**)
