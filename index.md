@@ -13,7 +13,7 @@ He received his Ph.D. degree in the School of Computer Science and Technology un
 
 His research interests include mobile–cloud LLM inference systems, LLM training checkpoints, and highly reliable distributed storage systems.
 
-He has published 22 papers in international conferences and journals of storage systems, including FAST, HPCA, INFOCOM, ICPP, IPDPS, HotStorage, HotOS, ICCD, and jounarls TC, TPDS, TACO, TCAD, TIT, JPDC, TR.
+He has published 22 papers in international conferences and journals of storage systems, including FAST, HPCA, INFOCOM, HotOS, HotStorage, ICPP, ICDD, IPDPS, and jounarls TC, TPDS, TACO, TCAD, TIT, JPDC, TR.
 
 <!-- 
 designing and building dependable techniques (theory + system), e.g., erasure coding (RS/LRC/MSR codes, etc), for distributed AI/persistent/caching(in-memory) storage systems.
